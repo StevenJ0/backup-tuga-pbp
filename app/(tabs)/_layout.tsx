@@ -24,10 +24,19 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="login" 
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          title: 'Login',
+          href : null, 
+          tabBarStyle : { display: 'none' },
+        }}
+      />
+      <Tabs.Screen
+        name="register" 
+        options={{
+          title: 'Register',
+          href : null, 
+          tabBarStyle : { display: 'none' },
         }}
       />
     </Tabs>
